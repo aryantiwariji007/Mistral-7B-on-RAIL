@@ -1,0 +1,13 @@
+{
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "sft_adapter": "outputs/mistral7b_fair_sft",
+    "dpo_adapter": "outputs/mistral7b_fair_dpo",
+    "max_new_tokens": 256,
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "use_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "mnli_model": "facebook/roberta-large-mnli",
+    "eval_prompts_path": "prompts/fairness_eval_prompts.txt",
+    "out_csv": "outputs/fairness_eval_results.csv"
+}

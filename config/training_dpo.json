@@ -1,0 +1,23 @@
+{
+    "base_model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "output_dir": "outputs/mistral7b_fair_dpo",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "learning_rate": 5e-6,
+    "num_train_epochs": 1,
+    "per_device_train_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "max_prompt_len": 1024,
+    "max_response_len": 512,
+    "bf16": false,
+    "fp16": true,
+    "use_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "beta": 0.1,
+    "warmup_ratio": 0.03,
+    "logging_steps": 25,
+    "save_strategy": "epoch",
+    "report_to": "none",
+    "train_csv": "data/rail_hh_fairness_dpo.csv"
+}
